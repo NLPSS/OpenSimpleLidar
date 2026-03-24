@@ -1,0 +1,6 @@
+DataRate=100.000000
+DataType=Quaternion
+version=3
+OpenSimVersion=4.1
+endheader
+time	ground_imu    radius_imu

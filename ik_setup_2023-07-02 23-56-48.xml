@@ -1,0 +1,16 @@
+<OpenSimDocument Version="40000">
+	<IMUInverseKinematicsTool>
+		
+		<results_directory />
+		
+		<time_range>0 1.7</time_range>
+		
+		<output_motion_file>motion_2023-07-02 23-56-48</output_motion_file>
+		
+		<report_errors>false</report_errors>
+		
+		<sensor_to_opensim_rotations>0 180 0</sensor_to_opensim_rotations>
+		
+		<orientations_file>orientation_2023-07-02 23-56-48</orientations_file>
+	</IMUInverseKinematicsTool>
+</OpenSimDocument>

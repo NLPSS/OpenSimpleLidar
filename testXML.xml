@@ -1,0 +1,16 @@
+<OpenSimDocument Version="40000">
+	<IMUInverseKinematicsTool>
+		
+		<results_directory>123123123</results_directory>
+		
+		<time_range>123123123</time_range>
+		
+		<output_motion_file>123123123</output_motion_file>
+		
+		<report_errors>123123123</report_errors>
+		
+		<sensor_to_opensim_rotations>123123123</sensor_to_opensim_rotations>
+		
+		<orientations_file>123123123</orientations_file>
+	</IMUInverseKinematicsTool>
+</OpenSimDocument>
