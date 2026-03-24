@@ -66,7 +66,6 @@ def iplacerXML(base_imu_label, base_heading_axis, r_x, r_y, r_z, curDate, oSimDi
             child.text = resultDic[child.tag]
 
     tree.write(oSimDiplomaPath + '\\' + fileName)
-
     return fileName
 
 
